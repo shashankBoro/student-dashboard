@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🎓 Student Dashboard</h1>
+
+    <!-- Tabs -->
+    <div class="tabs">
+        <button onclick="openTab('tasks')" class="active">Tasks</button>
+        <button onclick="openTab('notes')">Notes</button>
+        <button onclick="openTab('about')">About</button>
+    </div>
+
+    <!-- Task Section -->
+    <div id="tasks" class="tab-content active-tab">
+        <input type="text" id="taskInput" placeholder="Enter task...">
+        <button onclick="addTask()">Add Task</button>
+        <ul id="taskList"></ul>
+    </div>
+
+    <!-- Notes Section -->
+    <div id="notes" class="tab-content">
+        <textarea id="noteInput" placeholder="Write your notes..."></textarea>
+        <button onclick="saveNote()">Save Note</button>
+        <p id="savedNote"></p>
+    </div>
+
+    <!-- About Section -->
+    <div id="about" class="tab-content">
+        <p>This is a simple student dashboard project.</p>
+        <p>You can manage tasks and save notes easily.</p>
+    </div>
+</div>
+
+<footer>
+    <p>Shashank Boro | Course: BCA (IBM) | Section A</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
